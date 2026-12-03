@@ -1,0 +1,10 @@
+{
+  "id": "hover-blur",
+  "name": "Hover Blur",
+  "version": "1.0.0",
+  "minAppVersion": "1.0.0",
+  "description": "Hide your notes behind a blur with one click for privacy, and reveal a single line by hovering over it.",
+  "author": "Shawn Liu",
+  "authorUrl": "https://github.com/xiaoqunLiu",
+  "isDesktopOnly": false
+}

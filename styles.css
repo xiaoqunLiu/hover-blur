@@ -1,0 +1,10 @@
+/* Editing mode: blur each line/block, except the one under the mouse */
+body.hover-blur-on .markdown-source-view .cm-content > :not(:hover),
+/* Reading mode: blur each block, except the one under the mouse */
+body.hover-blur-on .markdown-preview-sizer > :not(:hover),
+body.hover-blur-on .inline-title:not(:hover),
+/* Everything else (PDF, canvas, sidebars, hover previews): blur the whole pane until hovered */
+body.hover-blur-on .workspace-leaf-content:not([data-type="markdown"]) > .view-content:not(:hover),
+body.hover-blur-on .hover-popover:not(:hover) {
+  filter: blur(8px);
+}
